@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1719830000000",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "course": "Web Development",
+    "date": "2026-06-20"
+  },
+  {
+    "id": "1719830050000",
+    "name": "Priya Verma",
+    "email": "priya.verma@example.com",
+    "course": "Data Science",
+    "date": "2026-06-22"
+  }
+]

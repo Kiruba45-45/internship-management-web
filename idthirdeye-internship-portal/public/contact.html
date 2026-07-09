@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | idThirdeye Technology Solutions</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">iT</span>
+        id<span>Thirdeye</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="internship.html">Internships</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html" class="nav-cta">Admin</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= PAGE HEADER ================= -->
+  <section class="about-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Have a question about our internships or services? Reach out to us.</p>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT CONTENT ================= -->
+  <section>
+    <div class="container contact-grid">
+
+      <!-- Contact Info -->
+      <div class="contact-info-card">
+        <h3>Get in Touch</h3>
+
+        <div class="contact-info-item">
+          <div class="icon-box">📍</div>
+          <div>
+            <h4>Our Office</h4>
+            <p>Mumbai, Maharashtra, India</p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="icon-box">📧</div>
+          <div>
+            <h4>Email Us</h4>
+            <p>info@idthirdeye.com</p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="icon-box">📞</div>
+          <div>
+            <h4>Call Us</h4>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="icon-box">⏰</div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Mon - Sat: 10:00 AM - 7:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="form-wrapper" style="margin:0;">
+        <h2>Send a Message</h2>
+        <p>Fill the form below and we'll respond within 24 hours.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group" id="cNameGroup">
+            <label for="cName">Full Name</label>
+            <input type="text" id="cName" placeholder="Enter your full name" />
+            <div class="error-text">Please enter your full name.</div>
+          </div>
+
+          <div class="form-group" id="cEmailGroup">
+            <label for="cEmail">Email Address</label>
+            <input type="email" id="cEmail" placeholder="you@example.com" />
+            <div class="error-text">Please enter a valid email address.</div>
+          </div>
+
+          <div class="form-group" id="cMessageGroup">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" rows="5" placeholder="Write your message here..."></textarea>
+            <div class="error-text">Please enter a message (at least 10 characters).</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+
+        <!-- Success message shown after submission -->
+        <div id="successMessage" style="display:none; margin-top:18px; padding:14px; background:#eafaf1; color:#1e9e6b; border-radius:8px; font-weight:600; text-align:center;">
+          ✅ Your message has been sent successfully!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>idThirdeye Technology Solutions</h4>
+          <p>Empowering students with real-world tech skills through practical, mentor-led internship programs.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="internship.html">Internships</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>📍 Mumbai, Maharashtra, India</li>
+            <li>📧 info@idthirdeye.com</li>
+            <li>📞 +91 98765 43210</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 idThirdeye Technology Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

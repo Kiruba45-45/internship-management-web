@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internships | idThirdeye Technology Solutions</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">iT</span>
+        id<span>Thirdeye</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="internship.html">Internships</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html" class="nav-cta">Admin</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= PAGE HEADER ================= -->
+  <section class="about-hero">
+    <div class="container">
+      <h1>Internship Programs</h1>
+      <p>Choose a domain and start your journey towards real-world tech experience.</p>
+    </div>
+  </section>
+
+  <!-- ================= INTERNSHIP LISTING (loaded from backend) ================= -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <span class="tag">Available Programs</span>
+        <h2>Our Internship Tracks</h2>
+        <p>These are fetched live from our backend server via the <code>/api/internships</code> API.</p>
+      </div>
+
+      <!-- Loading spinner shown while fetching data -->
+      <div class="spinner" id="loadingSpinner"></div>
+
+      <!-- Internship cards will be injected here by JavaScript -->
+      <div class="internship-list" id="internshipList"></div>
+    </div>
+  </section>
+
+  <!-- ================= APPLY FORM ================= -->
+  <section id="apply" style="background:#fff;">
+    <div class="container">
+      <div class="form-wrapper">
+        <h2>Apply for an Internship</h2>
+        <p>Fill in your details below and our team will get back to you shortly.</p>
+
+        <form id="applyForm" novalidate>
+          <div class="form-group" id="nameGroup">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" />
+            <div class="error-text">Please enter your full name (at least 3 characters).</div>
+          </div>
+
+          <div class="form-group" id="emailGroup">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" />
+            <div class="error-text">Please enter a valid email address.</div>
+          </div>
+
+          <div class="form-group" id="courseGroup">
+            <label for="course">Select Internship Course</label>
+            <select id="course" name="course">
+              <option value="">-- Select a course --</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Data Science">Data Science</option>
+              <option value="Java Development">Java Development</option>
+              <option value="UI/UX Design">UI/UX Design</option>
+              <option value="Digital Marketing">Digital Marketing</option>
+            </select>
+            <div class="error-text">Please select a course.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>idThirdeye Technology Solutions</h4>
+          <p>Empowering students with real-world tech skills through practical, mentor-led internship programs.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="internship.html">Internships</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>📍 Mumbai, Maharashtra, India</li>
+            <li>📧 info@idthirdeye.com</li>
+            <li>📞 +91 98765 43210</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 idThirdeye Technology Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/internship.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | idThirdeye Technology Solutions</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">iT</span>
+        id<span>Thirdeye</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="internship.html">Internships</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html" class="nav-cta active">Admin</a></li>
+      </ul>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================= LOGIN SECTION (shown by default) ================= -->
+  <div id="loginSection" class="login-wrapper">
+    <div class="login-box">
+      <div class="logo-icon" style="width:56px;height:56px;font-size:20px;">iT</div>
+      <h2>Admin Login</h2>
+      <p>Login to manage internship applications.</p>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group" id="userGroup">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter admin username" />
+          <div class="error-text">Username is required.</div>
+        </div>
+
+        <div class="form-group" id="passGroup">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter admin password" />
+          <div class="error-text">Password is required.</div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Login</button>
+      </form>
+
+      <p style="margin-top:20px; font-size:12px; color:#8a90a3;">
+        Demo credentials — Username: <strong>admin</strong> &nbsp;|&nbsp; Password: <strong>admin123</strong>
+      </p>
+    </div>
+  </div>
+
+  <!-- ================= DASHBOARD SECTION (hidden until login) ================= -->
+  <div id="dashboardSection" style="display:none;">
+
+    <div class="dashboard-header">
+      <div class="container">
+        <h2>Welcome, <span>Admin</span> 👋</h2>
+        <button class="btn btn-outline" id="logoutBtn" style="border-color: var(--orange); color:#fff;">Logout</button>
+      </div>
+    </div>
+
+    <div class="container" style="padding: 40px 20px;">
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="num" id="totalApplications">0</div>
+          <div class="label">Total Applications</div>
+        </div>
+        <div class="stat-card">
+          <div class="num" id="todayApplications">0</div>
+          <div class="label">Applications Today</div>
+        </div>
+        <div class="stat-card">
+          <div class="num" id="totalCourses">0</div>
+          <div class="label">Unique Courses Applied</div>
+        </div>
+      </div>
+
+      <!-- Applications Table -->
+      <div class="section-title" style="text-align:left; margin-bottom:20px;">
+        <span class="tag">Manage</span>
+        <h2 style="font-size:24px;">Internship Applications</h2>
+      </div>
+
+      <div class="spinner" id="dashSpinner"></div>
+
+      <div class="table-wrapper">
+        <table id="applicationsTable" style="display:none;">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Course</th>
+              <th>Date Applied</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="applicationsBody"></tbody>
+        </table>
+        <div class="empty-state" id="emptyState" style="display:none;">
+          No applications received yet.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
